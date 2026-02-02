@@ -1,0 +1,48 @@
+.student-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.student-loading {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  font-size: 1.125rem;
+}
+
+.student-content {
+  flex: 1;
+  margin: 1.5rem;
+  padding: 2rem;
+  background: rgba(30, 41, 59, 0.9);
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.student-content h2 {
+  color: #f1f5f9;
+  margin-bottom: 1.5rem;
+}
+
+.student-info {
+  margin-bottom: 1.5rem;
+  color: #cbd5e1;
+  line-height: 1.8;
+}
+
+.student-info strong {
+  color: #94a3b8;
+  margin-right: 0.5rem;
+}
+
+.student-note {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.glass-card {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+}

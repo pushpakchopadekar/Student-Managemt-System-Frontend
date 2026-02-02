@@ -1,0 +1,13 @@
+.admin-dashboard {
+  padding: 0.5rem 0;
+}
+
+.admin-dashboard h2 {
+  color: #f1f5f9;
+  margin-bottom: 1rem;
+}
+
+.admin-welcome {
+  color: #94a3b8;
+  line-height: 1.6;
+}

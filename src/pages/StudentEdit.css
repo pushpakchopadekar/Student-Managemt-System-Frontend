@@ -1,0 +1,65 @@
+.student-edit-wrapper {
+  padding: 0.5rem 0;
+}
+
+.student-edit-loading {
+  color: #94a3b8;
+  padding: 2rem;
+}
+
+.student-edit-form h2 {
+  color: #f1f5f9;
+  margin-bottom: 0.5rem;
+}
+
+.student-edit-name {
+  color: #94a3b8;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.student-edit-form input,
+.student-edit-form button {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(15, 23, 42, 0.6);
+  color: #e2e8f0;
+}
+
+.student-edit-form input::placeholder {
+  color: #94a3b8;
+}
+
+.student-edit-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.student-edit-form button {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+}
+
+.student-edit-form button:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.cancel-btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: #475569;
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.cancel-btn:hover {
+  background: #64748b;
+  color: #fff;
+  text-decoration: none;
+}

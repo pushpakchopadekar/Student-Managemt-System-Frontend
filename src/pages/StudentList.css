@@ -1,0 +1,80 @@
+.student-list-container {
+  padding: 0.5rem 0;
+}
+
+.student-list-container h2 {
+  color: #f1f5f9;
+  margin-bottom: 1rem;
+}
+
+.add-btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #22c55e;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.add-btn:hover {
+  background: #16a34a;
+  text-decoration: none;
+  color: #fff;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(15, 23, 42, 0.5);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.student-table th,
+.student-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+  color: #e2e8f0;
+}
+
+.student-table th {
+  background: rgba(30, 41, 59, 0.8);
+  color: #f1f5f9;
+  font-weight: 600;
+}
+
+.student-table tbody tr:hover {
+  background: rgba(51, 65, 85, 0.3);
+}
+
+.edit-btn {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  background: #3b82f6;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  margin-right: 0.5rem;
+}
+
+.edit-btn:hover {
+  background: #2563eb;
+  color: #fff;
+  text-decoration: none;
+}
+
+.delete-btn {
+  padding: 0.35rem 0.75rem;
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
